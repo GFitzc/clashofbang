@@ -1696,3 +1696,138 @@ label{
         font-size: 0.8rem;
     }
 }
+
+@media(max-width: 480px){
+    #register{
+        padding: 6px 12px;
+        display: inline-block;
+    }
+
+    .hero-page{
+        padding: 60px 15px;
+    }
+
+    .hero-page h1{
+        font-size: 42px; 
+        letter-spacing: 2px;
+    }
+
+    .slogan{
+        font-size: 14px;
+        letter-spacing: 3px;
+    }
+
+    .brief-info{
+        font-size: 15px;
+        height: auto; 
+        margin-bottom: 20px;
+    }
+
+    .card{
+        margin: 20px 15px;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    .row{
+        flex-direction: column; 
+        gap: 10px;
+    }
+
+    #name, #email{
+        width: 100%; 
+        box-sizing: border-box; 
+        margin: 5px 0 10px 0;
+    }
+
+    #troop{
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .age-ctrl{
+        justify-content: flex-start;
+        margin-top: 5px;
+    }
+
+    .carousel-page{
+        padding: 30px 15px;
+        height: auto;
+    }
+
+    .carousel-title{
+        font-size: 26px;
+        margin-top: 20px;
+    }
+
+    .carousel-layout{
+        flex-direction: column; 
+    }
+
+    .carousel-left{
+        flex: 1 1 100%;
+    }
+
+    .carousel-left .carousel-slide{
+        height: 250px; 
+    }
+
+    .carousel-controls .carousel-dots{
+        margin-left: 0; 
+    }
+
+    .news-panel{
+        border-left: none;
+        border-top: 1px solid var(--dark-border);
+    }
+
+    .the-favourite{
+        flex-direction: column;
+        gap: 30px;
+        width: 100%;
+        align-items: center;
+    }
+
+    .favourite-card{
+        min-width: 85%;
+        box-sizing: border-box;
+    }
+
+    #gallery-page{
+        padding: 0 15px;
+    }
+
+    .about-page{
+        padding: 40px 15px;
+        gap: 30px;
+    }
+
+    .about-text{
+        padding: 20px;
+    }
+
+
+    .about-logo .clash, 
+    .about-logo .of, 
+    .about-logo .bang{
+        font-size: 2rem;
+    }
+
+    .milestone-item{
+        width: 40%;
+        min-height: 10%;
+        padding: 20px;
+    }
+
+    .meet-page h2{
+        font-size: 1.5rem;
+    }
+
+    .creators-card{
+        margin-left: 0;
+    }
+
+    .favourite-troop-title{
+        font-size: 23px;
+    }
+}

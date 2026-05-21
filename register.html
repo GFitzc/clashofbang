@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400..900&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <a href="index.html">
+            <h2>Clash <span id="of">of</span> BaNG</h2>
+        </a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="troops.html">Troops</a>
+            <a href="aboutus.html">About Us</a>
+            <a href="register.html" id="register">Register</a>
+        </nav>
+
+        <button class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <div class="mobile" id="mobile">
+        <a href="index.html" class="active">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="troops.html">Troops</a>
+        <a href="aboutus.html">About Us</a>
+        <a href="register.html" id="register">Register</a>
+    </div>
+
+    <div class="regist-page">
+        <form class="card" id="reg-form" onsubmit="">
+            <h2 class="card-title">Join Our Community!</h2>
+            <hr>
+            <div class="row">
+                <div class="field">
+                    <input type="text" id="name" placeholder="Name">
+                    <div class="error" id="err-name"></div>
+                </div>
+
+                <div class="field age-field">
+                    <div class="age-label">Age (18+)</div>
+                    <div class="age-ctrl" id="age-ctrl">
+                        <button type="button" class="age-btn" id="age-minus" onclick="changeAge(-1)">-</button>
+                        <span id="age-display">18</span>    
+                        <button type="button" class="age-btn" id="age-plus" onclick="changeAge(1)">+</button>
+                    </div>
+                    <div class="error" id="err-age"></div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="field">
+                    <input type="text" id="email" placeholder="Email">
+                    <div class="error" id="err-email"></div>
+                </div>
+
+                <div class="field">
+                    <select id="troop"> 
+                        <option disabled selected id="favo-placeholder">Favourite Troop</option>
+                        <option>Barbarian</option>
+                        <option>Archer</option>
+                        <option>Giant</option>
+                        <option>Goblin</option>
+                        <option>Wall Breaker</option>
+                        <option>Balloon</option>
+                        <option>Wizard</option>
+                        <option>Healer</option>
+                        <option>Dragon</option>
+                    </select>
+                    <div class="error" id="err-troop"></div>
+                </div>
+            </div>
+
+            <div class="row row-bottom">
+                <div class="field gender-field">
+                    <span class="gender-label">Gender</span>
+                    <div class="gender-row">
+                        <label class="radio-label">
+                            <input type="radio" name="gender" value="Male">
+                            <span class="radio-custom"></span>
+                            Male
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="gender" value="Female">
+                            <span class="radio-custom"></span>
+                            Female
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="gender" value="Other">
+                            <span class="radio-custom"></span>
+                            Other
+                        </label>
+                    </div>
+                    <div class="error" id="err-gender"></div>
+                </div>
+
+                <div class="field reason-field">
+                    <textarea id="reason" placeholder="Reason to join"></textarea>
+                    <div class="error" id="err-reason"></div>
+                </div>
+            </div>
+            <input type="submit" placeholder="Submit" id="submit">
+        </form>
+    </div>
+
+    <script src="register.js"></script>
+</body>
+</html>
